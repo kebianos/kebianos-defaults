@@ -1,0 +1,10 @@
+9d87c5b1452d86e009dc83d5bd7998d2  usr/share/debsig/keyrings/EB3E94ADBE1229CF/microsoft.gpg
+82ce4b97c5123a3c9a698138deffe124  usr/share/doc/kebianos-defaults/changelog.Debian.gz
+fb85b11505192bd60d01047af8e2fb60  usr/share/doc/kebianos-defaults/copyright
+70795515ade75d3136a960ac05ef3e88  usr/share/doc/packages-microsoft-prod/changelog.Debian.gz
+3baec46326abbb4f5bdb23fd7aca2a29  usr/share/doc/packages-microsoft-prod/copyright
+9d87c5b1452d86e009dc83d5bd7998d2  usr/share/doc/packages-microsoft-prod/microsoft-prod.gpg
+b817c1c5d0142b213f7767d21f3d4366  usr/share/doc/packages-microsoft-prod/microsoft-prod.list
+71b7a50b8b2ac1d1c1f30fa51d3363d1  usr/share/doc/packages-microsoft-prod/microsoft.pol
+9d87c5b1452d86e009dc83d5bd7998d2  usr/share/keyrings/microsoft-prod.gpg
+b04848b59929bb0f621684d25a55bbae  usr/share/lintian/overrides/packages-microsoft-prod

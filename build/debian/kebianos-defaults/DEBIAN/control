@@ -1,0 +1,9 @@
+Package: kebianos-defaults
+Version: 2026.21.12+kebianos1.0.2-1
+Architecture: all
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Installed-Size: 45
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/kebianos/kebianos-defaults
+Description: Opciones predeterminadas para Kebian OS

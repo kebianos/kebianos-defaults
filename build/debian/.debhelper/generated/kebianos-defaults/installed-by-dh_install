@@ -1,0 +1,4 @@
+./usr/share
+./etc/apt
+./etc/debsig
+./etc/default

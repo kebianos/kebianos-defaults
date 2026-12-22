@@ -1,0 +1,3 @@
+/etc/apt/sources.list.d/microsoft-prod.list
+/etc/debsig/policies/EB3E94ADBE1229CF/microsoft.pol
+/etc/default/grub

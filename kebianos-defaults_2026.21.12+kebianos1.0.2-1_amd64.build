@@ -1,0 +1,45 @@
+ dpkg-buildpackage -us -uc -ui -b
+dpkg-buildpackage: información: paquete fuente kebianos-defaults
+dpkg-buildpackage: información: versión de las fuentes 2026.21.12+kebianos1.0.2-1
+dpkg-buildpackage: información: distribución de las fuentes stable
+dpkg-buildpackage: información: fuentes modificadas por Daniel <danny.mg302@gmail.com>
+ dpkg-source --before-build .
+dpkg-buildpackage: información: arquitectura del sistema amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   dh_auto_install --destdir=debian/kebianos-defaults/
+   dh_install
+   dh_installdocs
+   dh_installchangelogs
+   dh_installinitramfs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: construyendo el paquete `kebianos-defaults' en `../kebianos-defaults_2026.21.12+kebianos1.0.2-1_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../kebianos-defaults_2026.21.12+kebianos1.0.2-1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../kebianos-defaults_2026.21.12+kebianos1.0.2-1_amd64.changes
+dpkg-genchanges: información: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
+Now running lintian kebianos-defaults_2026.21.12+kebianos1.0.2-1_amd64.changes ...
+E: kebianos-defaults: extended-description-is-empty
+E: kebianos-defaults: package-installs-apt-sources [etc/apt/sources.list.d/microsoft-prod.list]
+W: kebianos-defaults: debian-changelog-has-wrong-day-of-week 2026-12-21 was a Monday [usr/share/doc/kebianos-defaults/changelog.Debian.gz:1]
+W: kebianos-defaults: initial-upload-closes-no-bugs [usr/share/doc/kebianos-defaults/changelog.Debian.gz:1]
+W: kebianos-defaults: maintainer-script-empty [postrm]
+W: kebianos-defaults: maintainer-script-ignores-errors [postrm]
+Finished running lintian.
