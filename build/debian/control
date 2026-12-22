@@ -9,4 +9,8 @@ Homepage: https://github.com/kebianos/kebianos-defaults
 
 Package: kebianos-defaults
 Architecture: all
+Conflicts: packages-microsoft-prod
+Replaces: packages-microsoft-prod
 Description: Opciones predeterminadas para Kebian OS
+ Este paquete configura los valores y archivos predeterminados
+ utilizados por KebianOS.

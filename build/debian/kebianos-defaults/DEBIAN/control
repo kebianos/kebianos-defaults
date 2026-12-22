@@ -1,9 +1,13 @@
 Package: kebianos-defaults
-Version: 2026.21.12+kebianos1.0.2-1
+Version: 2026.21.12+kebianos1.0.2-2
 Architecture: all
 Maintainer: Daniel Magon <danny.mg302@gmail.com>
-Installed-Size: 45
+Installed-Size: 44
+Conflicts: packages-microsoft-prod
+Replaces: packages-microsoft-prod
 Section: metapackages
 Priority: optional
 Homepage: https://github.com/kebianos/kebianos-defaults
 Description: Opciones predeterminadas para Kebian OS
+ Este paquete configura los valores y archivos predeterminados
+ utilizados por KebianOS.

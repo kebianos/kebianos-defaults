@@ -1,3 +1,9 @@
+kebianos-defaults (2026.21.12+kebianos1.0.2-2) stable; urgency=medium
+
+  * Se añadio la "Conflicts: packages-microsoft-prod" para evitar que entren en conflicto
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 21 Dec 2026 10:21:00 -0500
+
 kebianos-defaults (2026.21.12+kebianos1.0.2-1) stable; urgency=low
 
   * Vercion Inicial
