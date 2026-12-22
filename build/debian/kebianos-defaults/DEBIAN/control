@@ -1,8 +1,8 @@
 Package: kebianos-defaults
-Version: 2026.21.12+kebianos1.0.2-2
+Version: 2026.21.12+kebianos1.0.2-3
 Architecture: all
 Maintainer: Daniel Magon <danny.mg302@gmail.com>
-Installed-Size: 44
+Installed-Size: 60
 Conflicts: packages-microsoft-prod
 Replaces: packages-microsoft-prod
 Section: metapackages

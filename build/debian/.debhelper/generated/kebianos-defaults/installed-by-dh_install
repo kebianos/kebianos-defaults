@@ -2,3 +2,4 @@
 ./etc/apt
 ./etc/debsig
 ./etc/default
+./etc/skel

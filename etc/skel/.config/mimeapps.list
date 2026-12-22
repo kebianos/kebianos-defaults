@@ -1,0 +1,25 @@
+[Added Associations]
+application/vnd.debian.binary-package=gdebi.desktop;
+application/x-extension-htm=userapp-Firefox-SYZU03.desktop;
+application/x-extension-html=userapp-Firefox-SYZU03.desktop;
+application/x-extension-shtml=userapp-Firefox-SYZU03.desktop;
+application/x-extension-xht=userapp-Firefox-SYZU03.desktop;
+application/x-extension-xhtml=userapp-Firefox-SYZU03.desktop;
+application/xhtml+xml=userapp-Firefox-SYZU03.desktop;
+text/html=userapp-Firefox-SYZU03.desktop;
+x-scheme-handler/chrome=userapp-Firefox-SYZU03.desktop;
+x-scheme-handler/http=userapp-Firefox-SYZU03.desktop;
+x-scheme-handler/https=userapp-Firefox-SYZU03.desktop;
+
+[Default Applications]
+application/vnd.debian.binary-package=gdebi.desktop;
+application/x-extension-htm=userapp-Firefox-SYZU03.desktop
+application/x-extension-html=userapp-Firefox-SYZU03.desktop
+application/x-extension-shtml=userapp-Firefox-SYZU03.desktop
+application/x-extension-xht=userapp-Firefox-SYZU03.desktop
+application/x-extension-xhtml=userapp-Firefox-SYZU03.desktop
+application/xhtml+xml=userapp-Firefox-SYZU03.desktop
+text/html=userapp-Firefox-SYZU03.desktop
+x-scheme-handler/chrome=userapp-Firefox-SYZU03.desktop
+x-scheme-handler/http=userapp-Firefox-SYZU03.desktop
+x-scheme-handler/https=userapp-Firefox-SYZU03.desktop

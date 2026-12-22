@@ -2,16 +2,16 @@ Format: 1.0
 Source: kebianos-defaults
 Binary: kebianos-defaults
 Architecture: all
-Version: 2026.21.12+kebianos1.0.2-2
+Version: 2026.21.12+kebianos1.0.2-3
 Checksums-Md5:
- 42c3472f10d9c7d776d6c0639452d2aa 5748 kebianos-defaults_2026.21.12+kebianos1.0.2-2_all.deb
+ 480f631f6b6c6dfb08ff3d62ca60f87c 7924 kebianos-defaults_2026.21.12+kebianos1.0.2-3_all.deb
 Checksums-Sha1:
- 5ce6139c5eb599d8e73fcbce08109e6ca1648f3a 5748 kebianos-defaults_2026.21.12+kebianos1.0.2-2_all.deb
+ 3f77cf8daa9fdd11abdc803184bccac74ef1cf16 7924 kebianos-defaults_2026.21.12+kebianos1.0.2-3_all.deb
 Checksums-Sha256:
- fb1d0279c98aeff6296b6eb10d4846f15e57508859557a00c668b09ae322a4b8 5748 kebianos-defaults_2026.21.12+kebianos1.0.2-2_all.deb
+ b959da28b5b63f56a51e1c09e0cccdf261e4e12a4a873ce287ae8a156f2fb73b 7924 kebianos-defaults_2026.21.12+kebianos1.0.2-3_all.deb
 Build-Origin: Debian
 Build-Architecture: amd64
-Build-Date: Tue, 22 Dec 2026 10:23:49 -0500
+Build-Date: Tue, 22 Dec 2026 12:31:28 -0500
 Installed-Build-Depends:
  autoconf (= 2.72-3.1),
  automake (= 1:1.17-4),
@@ -48,6 +48,7 @@ Installed-Build-Depends:
  g++-14 (= 14.2.0-19),
  g++-14-x86-64-linux-gnu (= 14.2.0-19),
  g++-x86-64-linux-gnu (= 4:14.2.0-1),
+ gawk (= 1:5.2.1-2+b1),
  gcc (= 4:14.2.0-1),
  gcc-14 (= 14.2.0-19),
  gcc-14-base (= 14.2.0-19),
@@ -116,9 +117,11 @@ Installed-Build-Depends:
  libperl5.40 (= 5.40.1-6+deb13u1),
  libpipeline1 (= 1.5.8-1),
  libquadmath0 (= 14.2.0-19),
+ libreadline8t64 (= 8.2-6),
  libseccomp2 (= 2.6.0-2),
  libselinux1 (= 3.8.1-1),
  libsframe1 (= 2.44-3),
+ libsigsegv2 (= 2.14-1+b2),
  libsmartcols1 (= 2.41.5-0+deb13u1),
  libsqlite3-0 (= 3.46.1-7+deb13u2),
  libssl3t64 (= 3.5.10-1~deb13u1),
@@ -148,6 +151,7 @@ Installed-Build-Depends:
  perl-base (= 5.40.1-6+deb13u1),
  perl-modules-5.40 (= 5.40.1-6+deb13u1),
  po-debconf (= 1.0.21+nmu1),
+ readline-common (= 8.2-6),
  rpcsvc-proto (= 1.4.3-1),
  sed (= 4.9-2+deb13u1),
  sensible-utils (= 0.0.25),
@@ -168,4 +172,4 @@ Environment:
  LC_PAPER="es_CO.UTF-8"
  LC_TELEPHONE="es_CO.UTF-8"
  LC_TIME="es_CO.UTF-8"
- SOURCE_DATE_EPOCH="1797866460"
+ SOURCE_DATE_EPOCH="1797874260"

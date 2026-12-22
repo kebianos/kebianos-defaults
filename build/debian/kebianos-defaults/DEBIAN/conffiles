@@ -1,3 +1,9 @@
 /etc/apt/sources.list.d/microsoft-prod.list
 /etc/debsig/policies/EB3E94ADBE1229CF/microsoft.pol
 /etc/default/grub
+/etc/skel/.config/PlasmaDiscoverUpdates
+/etc/skel/.config/dolphinrc
+/etc/skel/.config/kdeglobals
+/etc/skel/.config/ksmserverrc
+/etc/skel/.config/mimeapps.list
+/etc/skel/.config/plasma-org.kde.plasma.desktop-appletsrc
