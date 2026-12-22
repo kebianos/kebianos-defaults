@@ -59,7 +59,7 @@ popupHeight=508
 popupWidth=647
 
 [Containments][2][Applets][3][Configuration][General]
-favoritesPortedToKAstats=true
+favoritesPortedToKAstats=false
 
 [Containments][2][Applets][5]
 immutability=1

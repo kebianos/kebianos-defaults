@@ -1,0 +1,25 @@
+Format: 1.8
+Date: Thu, 21 Dec 2026 16:41:00 -0500
+Source: kebianos-defaults
+Binary: kebianos-defaults
+Architecture: all
+Version: 2026.12.21+kebianos1.0.2-4
+Distribution: stable
+Urgency: medium
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Changed-By: Daniel <danny.mg302@gmail.com>
+Description:
+ kebianos-defaults - Opciones predeterminadas para Kebian OS
+Changes:
+ kebianos-defaults (2026.12.21+kebianos1.0.2-4) stable; urgency=medium
+ .
+   * Se modifico el archivo plasma-org.kde.plasma.desktop-appletsrc para la configuracion de favoritos
+Checksums-Sha1:
+ 63fe2eec3e765fea661aeaefc0cda8a28248db8c 7980 kebianos-defaults_2026.12.21+kebianos1.0.2-4_all.deb
+ 24de349b815c10d5d2be5c011e247f35923eaf2b 5170 kebianos-defaults_2026.12.21+kebianos1.0.2-4_amd64.buildinfo
+Checksums-Sha256:
+ b939acefc0c3fe7033925bbe3b002047925f42886f971723ee8908c5ba3c42fd 7980 kebianos-defaults_2026.12.21+kebianos1.0.2-4_all.deb
+ eab14599ac7f8cd880bc6c73c3b3e1d4ae8f01493d18571425d16349a56decf3 5170 kebianos-defaults_2026.12.21+kebianos1.0.2-4_amd64.buildinfo
+Files:
+ 725296f067e33e9dc343272cdae0a4c2 7980 metapackages optional kebianos-defaults_2026.12.21+kebianos1.0.2-4_all.deb
+ eada53b12768763503ec8eaed246113e 5170 metapackages optional kebianos-defaults_2026.12.21+kebianos1.0.2-4_amd64.buildinfo

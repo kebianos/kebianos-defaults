@@ -1,3 +1,9 @@
+kebianos-defaults (2026.12.21+kebianos1.0.2-4) stable; urgency=medium
+
+  * Se modifico el archivo plasma-org.kde.plasma.desktop-appletsrc para la configuracion de favoritos
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 21 Dec 2026 16:41:00 -0500
+
 kebianos-defaults (2026.12.21+kebianos1.0.2-3) stable; urgency=medium
 
   * Se añadieron archivos de configuracion en skel
