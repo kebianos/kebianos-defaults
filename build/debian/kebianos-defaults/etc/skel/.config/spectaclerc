@@ -1,0 +1,8 @@
+[General]
+autoSaveImage=true
+clipboardGroup=PostScreenshotCopyImage
+rememberSelectionRect=Never
+
+[ImageSave]
+imageCompressionQuality=100
+

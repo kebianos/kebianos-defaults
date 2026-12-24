@@ -1,0 +1,25 @@
+Format: 1.8
+Date: Thu, 24 Dec 2026 18:51:00 -0500
+Source: kebianos-defaults
+Binary: kebianos-defaults
+Architecture: all
+Version: 2026.12.24+kebianos1.0.2-7
+Distribution: stable
+Urgency: low
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Changed-By: Daniel <danny.mg302@gmail.com>
+Description:
+ kebianos-defaults - Opciones predeterminadas para Kebian OS
+Changes:
+ kebianos-defaults (2026.12.24+kebianos1.0.2-7) stable; urgency=low
+ .
+   * Agregado preconfiguracion de spectacle
+Checksums-Sha1:
+ 711447e8dd3f6d29514af51992cdd23da9762911 7908 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ 49f44a0d709e52d7421f830fef848f26b90a1356 5062 kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
+Checksums-Sha256:
+ 2d57f5ba4e31d5b07011ad5223263a5ea9bdba9329b20b429a846ade7478047f 7908 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ bf06df5b50f5735d2d9b2c469c0dbe971c63d6f0a2e876c172219e840d503627 5062 kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
+Files:
+ 5e6cc3502c5daaa0e4c60e895874c376 7908 metapackages optional kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ a3d4ac2a48ce9d0ae16de722bfc5431e 5062 metapackages optional kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo

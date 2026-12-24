@@ -1,3 +1,9 @@
+kebianos-defaults (2026.12.24+kebianos1.0.2-7) stable; urgency=low
+
+  * Agregado preconfiguracion de spectacle
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 18:51:00 -0500
+
 kebianos-defaults (2026.12.21+kebianos1.0.2-6) stable; urgency=medium
 
   * Se elimino el preconfigurado de dolphin

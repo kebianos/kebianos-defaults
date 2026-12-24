@@ -1,6 +1,6 @@
  dpkg-buildpackage -us -uc -ui -b
 dpkg-buildpackage: información: paquete fuente kebianos-defaults
-dpkg-buildpackage: información: versión de las fuentes 2026.12.21+kebianos1.0.2-6
+dpkg-buildpackage: información: versión de las fuentes 2026.12.24+kebianos1.0.2-7
 dpkg-buildpackage: información: distribución de las fuentes stable
 dpkg-buildpackage: información: fuentes modificadas por Daniel <danny.mg302@gmail.com>
  dpkg-source --before-build .
@@ -28,18 +28,19 @@ dh binary
    dh_gencontrol
    dh_md5sums
    dh_builddeb
-dpkg-deb: construyendo el paquete `kebianos-defaults' en `../kebianos-defaults_2026.12.21+kebianos1.0.2-6_all.deb'.
- dpkg-genbuildinfo --build=binary -O../kebianos-defaults_2026.12.21+kebianos1.0.2-6_amd64.buildinfo
- dpkg-genchanges --build=binary -O../kebianos-defaults_2026.12.21+kebianos1.0.2-6_amd64.changes
+dpkg-deb: construyendo el paquete `kebianos-defaults' en `../kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.changes
 dpkg-genchanges: información: binary-only upload (no source code included)
  dpkg-source --after-build .
 dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
-Now running lintian kebianos-defaults_2026.12.21+kebianos1.0.2-6_amd64.changes ...
+Now running lintian kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.changes ...
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/PlasmaDiscoverUpdates]
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/]
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/kdeglobals]
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/ksmserverrc]
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/mimeapps.list]
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/plasma-org.kde.plasma.desktop-appletsrc]
+E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/spectaclerc]
 E: kebianos-defaults: package-installs-apt-sources [etc/apt/sources.list.d/microsoft-prod.list]
 Finished running lintian.

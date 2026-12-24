@@ -2,16 +2,16 @@ Format: 1.0
 Source: kebianos-defaults
 Binary: kebianos-defaults
 Architecture: all
-Version: 2026.12.21+kebianos1.0.2-6
+Version: 2026.12.24+kebianos1.0.2-7
 Checksums-Md5:
- 92ea304920e0434b7c47f70580cdbdf0 7776 kebianos-defaults_2026.12.21+kebianos1.0.2-6_all.deb
+ 5e6cc3502c5daaa0e4c60e895874c376 7908 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
 Checksums-Sha1:
- 1e760f134750858b47b3b21a3feb5aae2609c983 7776 kebianos-defaults_2026.12.21+kebianos1.0.2-6_all.deb
+ 711447e8dd3f6d29514af51992cdd23da9762911 7908 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
 Checksums-Sha256:
- 5ab50af5192bbdc72185ea87d135ed599b78eed870a8acaa02b0a2d08274e571 7776 kebianos-defaults_2026.12.21+kebianos1.0.2-6_all.deb
+ 2d57f5ba4e31d5b07011ad5223263a5ea9bdba9329b20b429a846ade7478047f 7908 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
 Build-Origin: Debian
 Build-Architecture: amd64
-Build-Date: Wed, 23 Dec 2026 20:52:34 -0500
+Build-Date: Thu, 24 Dec 2026 18:51:54 -0500
 Installed-Build-Depends:
  autoconf (= 2.72-3.1),
  automake (= 1:1.17-4),
@@ -168,4 +168,4 @@ Environment:
  LC_PAPER="es_CO.UTF-8"
  LC_TELEPHONE="es_CO.UTF-8"
  LC_TIME="es_CO.UTF-8"
- SOURCE_DATE_EPOCH="1798067520"
+ SOURCE_DATE_EPOCH="1798156260"

@@ -6,3 +6,4 @@
 /etc/skel/.config/ksmserverrc
 /etc/skel/.config/mimeapps.list
 /etc/skel/.config/plasma-org.kde.plasma.desktop-appletsrc
+/etc/skel/.config/spectaclerc
