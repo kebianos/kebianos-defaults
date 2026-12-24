@@ -32,4 +32,7 @@ case "$1" in
     ;;
 esac
 
+
+rm -rf /etc/skel/.config/dolphinrc
+
 exit 0
