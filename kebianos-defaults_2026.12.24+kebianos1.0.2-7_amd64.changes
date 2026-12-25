@@ -15,11 +15,11 @@ Changes:
  .
    * Agregado preconfiguracion de spectacle
 Checksums-Sha1:
- b2ca560bd1b032c98ed390c112ef26bf76a38607 7994 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
- fb37211828915d86b48b2ded325b7f34daac80c2 5062 kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
+ f2a20c8a1c8c5874d2ddbb0767899ab1bf2c2592 8022 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ e44bd31981f5706e7d9eed06199f5e6e7c5dc707 5062 kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
 Checksums-Sha256:
- f6a314712c2a853dcb2da271440a7f409b64a67fae17b09a33a8f247c509d39b 7994 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
- ff1ef40121a1142e887087cfd9117465d7e0a6d7eab2189de522cc3a8aad118a 5062 kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
+ 97c425ab67b14c0918d2a8cef3f1548458387e1ff9d01cf6c7e4dea8c67ce9d8 8022 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ cf3df7eb5cf9a190488411856a68d1a36f2151dbedc7cd9c2b10985e03dd30c7 5062 kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
 Files:
- ec8c9567f29190ee83d0ee399bf05c84 7994 metapackages optional kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
- 5ab87f18553f97f4b9025255e9a3c4ce 5062 metapackages optional kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
+ 7aedf97acbd2ddb687d0b597a4bcd38a 8022 metapackages optional kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ cb9489bbe6ff2feed64602305e528faa 5062 metapackages optional kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
