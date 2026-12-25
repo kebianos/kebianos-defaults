@@ -4,14 +4,14 @@ Binary: kebianos-defaults
 Architecture: all
 Version: 2026.12.24+kebianos1.0.2-7
 Checksums-Md5:
- 5e6cc3502c5daaa0e4c60e895874c376 7908 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ ec8c9567f29190ee83d0ee399bf05c84 7994 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
 Checksums-Sha1:
- 711447e8dd3f6d29514af51992cdd23da9762911 7908 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ b2ca560bd1b032c98ed390c112ef26bf76a38607 7994 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
 Checksums-Sha256:
- 2d57f5ba4e31d5b07011ad5223263a5ea9bdba9329b20b429a846ade7478047f 7908 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
+ f6a314712c2a853dcb2da271440a7f409b64a67fae17b09a33a8f247c509d39b 7994 kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb
 Build-Origin: Debian
 Build-Architecture: amd64
-Build-Date: Thu, 24 Dec 2026 18:51:54 -0500
+Build-Date: Thu, 24 Dec 2026 19:07:16 -0500
 Installed-Build-Depends:
  autoconf (= 2.72-3.1),
  automake (= 1:1.17-4),

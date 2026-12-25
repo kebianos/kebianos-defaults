@@ -27,14 +27,19 @@ dh binary
    dh_installdeb
    dh_gencontrol
    dh_md5sums
-   dh_builddeb
+   debian/rules override_dh_builddeb
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/kebianos-defaults/build'
+dh_builddeb -- -Zzstd -z22 --threads-max=4
 dpkg-deb: construyendo el paquete `kebianos-defaults' en `../kebianos-defaults_2026.12.24+kebianos1.0.2-7_all.deb'.
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/kebianos-defaults/build'
  dpkg-genbuildinfo --build=binary -O../kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.buildinfo
  dpkg-genchanges --build=binary -O../kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.changes
 dpkg-genchanges: información: binary-only upload (no source code included)
  dpkg-source --after-build .
 dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
 Now running lintian kebianos-defaults_2026.12.24+kebianos1.0.2-7_amd64.changes ...
+E: kebianos-defaults: malformed-deb-archive second (official) member control.tar.zst not control.tar.(gz|xz)
+E: kebianos-defaults: malformed-deb-archive third (official) member data.tar.zst not data.tar.(gz|xz|bz2|lzma)
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/PlasmaDiscoverUpdates]
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/]
 E: kebianos-defaults: package-contains-file-in-etc-skel [etc/skel/.config/kdeglobals]
